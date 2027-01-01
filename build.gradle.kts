@@ -16,7 +16,7 @@ dependencies {
     annotationProcessor("org.projectlombok:lombok:1.18.42")
 
     implementation("com.google.code.gson:gson:2.13.2")
-    implementation("net.lingala.zip4j:zip4j:2.11.6")
+    implementation("net.lingala.zip4j:zip4j:2.12.0")
     implementation("dnsjava:dnsjava:3.5.2")
 }
 
