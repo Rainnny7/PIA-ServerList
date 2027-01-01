@@ -3,6 +3,8 @@
 *.ctxt
 .mtj.tmp/
 *.jar
+!gradle/wrapper/gradle-wrapper.jar
+.gradle/
 *.war
 *.nar
 *.ear
@@ -19,6 +21,7 @@ out/
 build/
 work/
 target/
+servers/
 .idea_modules/
 atlassian-ide-plugin.xml
 com_crashlytics_export_strings.xml

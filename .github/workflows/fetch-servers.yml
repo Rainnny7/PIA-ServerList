@@ -6,47 +6,38 @@ on:
     - cron: "0 * * * *"
   push:
     branches: ["master"]
-    paths: [".github/workflows/fetch-servers.yml", "src/**", "pom.xml"]
+    paths: [".github/workflows/fetch-servers.yml", "src/**", "*.gradle.kts", "gradle/**"]
+
+permissions:
+  contents: write
+
+# Two runs at once would race to push
+concurrency:
+  group: fetch-servers
 
 jobs:
-  docker:
-    strategy:
-      matrix:
-        arch: [ "ubuntu-latest" ]
-        git-version: [ "2.44.0" ]
-        java-version: [ "17" ]
-        maven-version: [ "3.8.5" ]
-    runs-on: ${{ matrix.arch }}
-
-    # Steps to run
+  fetch:
+    runs-on: ubuntu-latest
     steps:
-      # Checkout the repo
       - name: Checkout
-        uses: actions/checkout@v4
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          sparse-checkout: |
-            .github
-            pom.xml
-            src
+        uses: actions/checkout@v7
 
-      # Setup Java and Maven
-      - name: Set up JDK and Maven
-        uses: s4u/setup-maven-action@v1.17.0
+      - name: Set up JDK
+        uses: actions/setup-java@v6
         with:
-          java-version: ${{ matrix.java-version }}
+          java-version: "17"
           distribution: "zulu"
-          maven-version: ${{ matrix.maven-version }}
+          cache: "gradle"
 
-      # Build the app and run it
       - name: Build and Run
-        run: mvn clean package -q -T4C && java -jar target/PIA-ServerList.jar
+        run: |
+          ./gradlew shadowJar --quiet
+          java -jar build/libs/PIA-ServerList.jar
 
       - name: Commit Changes
         run: |
-          git config --global user.email "github-ci@rainnny.club"
-          git config --global user.name "Rainnny-CI"
-          git add servers.json
-          git add README.md
+          git config user.email "github-ci@rainnny.club"
+          git config user.name "Rainnny-CI"
+          git add servers.json README.md
           git commit -m "Scheduled update"
-          git push https://${{ github.actor }}:${{ secrets.GITHUB_TOKEN }}@github.com/Rainnny7/PIA-ServerList
+          git push
