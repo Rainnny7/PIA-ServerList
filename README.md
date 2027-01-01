@@ -1,6 +1,6 @@
-![Servers](https://img.shields.io/badge/Servers-539-darkgreen)
+![Servers](https://img.shields.io/badge/Servers-578-darkgreen)
 ![Total Regions](https://img.shields.io/badge/Total_Regions-153-darkgreen)
-![Last Updated](https://img.shields.io/badge/Last_Updated-January_1_2027_07:11_EST-darkgreen)
+![Last Updated](https://img.shields.io/badge/Last_Updated-January_1_2027_07:14_EST-darkgreen)
 
 # PIA-ServerList
 An automatically updated list of IPs for PIA servers, this list is updated every hour, and servers in this list will be removed in they have not been seen in the last **Two Weeks**.
@@ -10,22 +10,28 @@ Wanna see the IP list? [Click Here](./servers.json)
 ## Servers
 | Region               | Servers |
 |----------------------|---------|
-| US New York | 10 |
-| Switzerland | 9 |
-| CA Toronto | 9 |
-| US Florida | 8 |
-| US East | 8 |
+| US New York | 14 |
+| CA Toronto | 13 |
+| US Seattle | 11 |
+| US Florida | 10 |
+| Switzerland | 10 |
+| Netherlands | 10 |
+| US Texas | 10 |
+| CA Montreal | 10 |
+| US Atlanta | 10 |
+| US East | 9 |
+| US Chicago | 9 |
+| US Silicon Valley | 9 |
+| CA Vancouver | 8 |
 | US Denver | 8 |
-| US Chicago | 8 |
-| US Texas | 8 |
+| UK London | 8 |
 | AU Melbourne | 8 |
-| CA Montreal | 8 |
-| US Atlanta | 8 |
-| CA Vancouver | 7 |
-| US Seattle | 7 |
-| US Silicon Valley | 7 |
+| CA Ontario | 8 |
+| France | 7 |
+| DE Frankfurt | 7 |
 | Venezuela | 6 |
 | Ecuador | 6 |
+| Panama | 6 |
 | US West | 6 |
 | Singapore | 6 |
 | Bahamas | 6 |
@@ -33,17 +39,13 @@ Wanna see the IP list? [Click Here](./servers.json)
 | Costa Rica | 6 |
 | JP Tokyo | 6 |
 | US New Mexico | 6 |
-| UK London | 6 |
 | Guatemala | 6 |
-| France | 6 |
 | IT Milano | 6 |
-| Netherlands | 6 |
-| DE Frankfurt | 6 |
 | Peru | 6 |
 | SE Stockholm | 6 |
-| CA Ontario | 6 |
+| US Houston | 6 |
+| Bolivia | 6 |
 | DK Copenhagen | 5 |
-| Panama | 5 |
 | US California | 5 |
 | Mexico | 5 |
 | ES Madrid | 5 |
@@ -51,8 +53,6 @@ Wanna see the IP list? [Click Here](./servers.json)
 | UK Southampton | 5 |
 | AU Sydney | 5 |
 | Latvia | 5 |
-| US Houston | 5 |
-| Bolivia | 5 |
 | Poland | 4 |
 | United Arab Emirates | 4 |
 | Saudi Arabia | 4 |
