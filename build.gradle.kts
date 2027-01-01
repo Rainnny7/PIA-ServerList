@@ -7,6 +7,12 @@ plugins {
 group = "me.braydon"
 version = "1.0"
 
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+}
+
 repositories {
     mavenCentral()
 }
@@ -26,7 +32,6 @@ application {
 
 tasks.withType<JavaCompile>().configureEach {
     options.encoding = "UTF-8"
-    options.release = 17
 }
 
 tasks.shadowJar {
