@@ -1,109 +1,165 @@
-![Servers](https://img.shields.io/badge/Servers-15,936-darkgreen)
-![Total Regions](https://img.shields.io/badge/Total_Regions-97-darkgreen)
-![Last Updated](https://img.shields.io/badge/Last_Updated-January_7_2025_14:00_EST-darkgreen)
+![Servers](https://img.shields.io/badge/Servers-478-darkgreen)
+![Total Regions](https://img.shields.io/badge/Total_Regions-153-darkgreen)
+![Last Updated](https://img.shields.io/badge/Last_Updated-January_1_2027_07:08_EST-darkgreen)
 
 # PIA-ServerList
-An automatically updated list of IPs for PIA servers, this list is updated every 10 Minutes, and servers in this list will be removed in they have not been seen in the last **Two Weeks**.
+An automatically updated list of IPs for PIA servers, this list is updated every hour, and servers in this list will be removed in they have not been seen in the last **Two Weeks**.
 
 Wanna see the IP list? [Click Here](./servers.json)
 
 ## Servers
 | Region               | Servers |
 |----------------------|---------|
-| US West | 689 |
-| US Chicago | 687 |
-| Netherlands | 650 |
-| CA Montreal | 610 |
-| US Atlanta | 568 |
-| US Washington DC | 567 |
-| CA Toronto | 551 |
-| US New York | 537 |
-| US Texas | 533 |
-| US Las Vegas | 500 |
-| US East | 500 |
-| US Silicon Valley | 494 |
-| US California | 468 |
-| US Florida | 458 |
-| AU Melbourne | 445 |
-| CA Vancouver | 431 |
-| US Seattle | 398 |
-| UK London | 357 |
-| AU Sydney | 325 |
-| DE Frankfurt | 324 |
-| US Denver | 304 |
-| Switzerland | 282 |
-| CA Ontario | 247 |
-| DE Berlin | 230 |
-| US Houston | 197 |
-| UK Manchester | 196 |
-| Sweden | 193 |
-| AU Perth | 183 |
-| New Zealand | 183 |
-| Japan | 180 |
-| France | 165 |
-| UK Southampton | 160 |
-| Mexico | 139 |
-| Ireland | 132 |
-| Singapore | 120 |
-| Estonia | 117 |
-| Norway | 112 |
-| Belgium | 100 |
-| Israel | 100 |
-| Spain | 97 |
-| Czech Republic | 94 |
-| Bahamas | 92 |
-| Denmark | 91 |
-| Italy | 87 |
-| Finland | 79 |
-| Argentina | 75 |
-| Panama | 71 |
-| Austria | 69 |
-| Brazil | 66 |
-| Poland | 64 |
-| Luxembourg | 62 |
-| Romania | 60 |
-| Latvia | 60 |
-| Ukraine | 59 |
-| India | 59 |
-| Greenland | 56 |
-| Lithuania | 55 |
-| Turkey | 52 |
-| Slovakia | 52 |
-| Andorra | 48 |
-| Taiwan | 46 |
-| Venezuela | 45 |
-| Greece | 45 |
-| Vietnam | 44 |
-| Portugal | 43 |
-| United Arab Emirates | 38 |
-| China | 38 |
-| Malta | 37 |
-| Albania | 36 |
-| Philippines | 36 |
-| Algeria | 36 |
-| Qatar | 33 |
-| Bangladesh | 31 |
-| Liechtenstein | 29 |
-| Isle OF Man | 29 |
-| Saudi Arabia | 28 |
-| Hungary | 28 |
-| Bulgaria | 28 |
-| Macao | 26 |
-| Montenegro | 26 |
-| Nigeria | 25 |
-| Moldova | 24 |
-| Cambodia | 24 |
-| Cyprus | 24 |
-| Morocco | 24 |
-| South Africa | 24 |
-| Egypt | 24 |
-| Macedonia | 24 |
-| Iceland | 24 |
-| Kazakhstan | 23 |
-| Monaco | 22 |
-| Georgia | 22 |
-| Hong Kong | 20 |
-| Serbia | 15 |
-| Armenia | 12 |
-| Mongolia | 12 |
-| Sri Lanka | 11 |
+| US Florida | 5 |
+| Venezuela | 5 |
+| CA Vancouver | 5 |
+| US Seattle | 5 |
+| US East | 5 |
+| Switzerland | 5 |
+| DK Copenhagen | 5 |
+| Ecuador | 5 |
+| Panama | 5 |
+| US California | 5 |
+| US West | 5 |
+| Singapore | 5 |
+| Mexico | 5 |
+| US Denver | 5 |
+| ES Madrid | 5 |
+| Bahamas | 5 |
+| Uruguay | 5 |
+| Costa Rica | 5 |
+| JP Tokyo | 5 |
+| US New Mexico | 5 |
+| CA Toronto | 5 |
+| US New York | 5 |
+| UK London | 5 |
+| Guatemala | 5 |
+| France | 5 |
+| US Chicago | 5 |
+| Belgium | 5 |
+| IT Milano | 5 |
+| Netherlands | 5 |
+| US Texas | 5 |
+| UK Southampton | 5 |
+| DE Frankfurt | 5 |
+| Peru | 5 |
+| US Silicon Valley | 5 |
+| AU Sydney | 5 |
+| AU Melbourne | 5 |
+| SE Stockholm | 5 |
+| CA Ontario | 5 |
+| Latvia | 5 |
+| US Houston | 5 |
+| CA Montreal | 5 |
+| Bolivia | 5 |
+| US Atlanta | 5 |
+| Poland | 4 |
+| United Arab Emirates | 4 |
+| Saudi Arabia | 4 |
+| Norway | 4 |
+| Argentina | 4 |
+| Chile | 4 |
+| Qatar | 4 |
+| Ireland | 4 |
+| AU Adelaide | 3 |
+| Andorra | 3 |
+| Estonia | 3 |
+| US Las Vegas | 3 |
+| DE Berlin | 3 |
+| UK Manchester | 3 |
+| South Korea | 3 |
+| Austria | 3 |
+| US South Carolina | 3 |
+| FI Helsinki | 3 |
+| Lithuania | 3 |
+| Greenland | 3 |
+| Luxembourg | 3 |
+| AU Brisbane | 3 |
+| US Tennessee | 3 |
+| Nigeria | 3 |
+| AU Perth | 3 |
+| US South Dakota | 3 |
+| North Macedonia | 3 |
+| US Wyoming | 3 |
+| Czech Republic | 3 |
+| Brazil | 3 |
+| India | 3 |
+| New Zealand | 3 |
+| US Alabama | 3 |
+| Iceland | 3 |
+| US Salt Lake City | 3 |
+| China | 3 |
+| Israel | 3 |
+| Albania | 2 |
+| US New Hampshire | 2 |
+| Moldova | 2 |
+| Philippines | 2 |
+| US Arkansas | 2 |
+| US Virginia | 2 |
+| US Ohio | 2 |
+| US Idaho | 2 |
+| Armenia | 2 |
+| Vietnam | 2 |
+| Indonesia | 2 |
+| US Wilmington | 2 |
+| US Kansas | 2 |
+| Turkey | 2 |
+| Ukraine | 2 |
+| US Indiana | 2 |
+| Algeria | 2 |
+| Portugal | 2 |
+| Cambodia | 2 |
+| US Maine | 2 |
+| Monaco | 2 |
+| Hungary | 2 |
+| Greece | 2 |
+| Mongolia | 2 |
+| US West Virginia | 2 |
+| Cyprus | 2 |
+| Colombia | 2 |
+| US Honolulu | 2 |
+| US Minnesota | 2 |
+| Hong Kong | 2 |
+| US Mississippi | 2 |
+| US Nebraska | 2 |
+| Bosnia And Herzegovina | 2 |
+| Bulgaria | 2 |
+| US Pennsylvania | 2 |
+| Macao | 2 |
+| Georgia | 2 |
+| US Iowa | 2 |
+| US North Carolina | 2 |
+| US Oregon | 2 |
+| Serbia | 2 |
+| US North Dakota | 2 |
+| Slovakia | 2 |
+| US Rhode Island | 2 |
+| Isle OF Man | 2 |
+| US Massachusetts | 2 |
+| Croatia | 2 |
+| Taiwan | 2 |
+| US Oklahoma | 2 |
+| Sri Lanka | 2 |
+| US Kentucky | 2 |
+| Nepal | 2 |
+| US Vermont | 2 |
+| Morocco | 2 |
+| Romania | 2 |
+| Malaysia | 2 |
+| ES Valencia | 2 |
+| US Wisconsin | 2 |
+| US Montana | 2 |
+| Kazakhstan | 2 |
+| US Michigan | 2 |
+| South Africa | 2 |
+| Slovenia | 2 |
+| Egypt | 2 |
+| US Missouri | 2 |
+| Malta | 2 |
+| US Connecticut | 2 |
+| US Baltimore | 2 |
+| US Alaska | 2 |
+| US Louisiana | 2 |
+| Bangladesh | 2 |
+| Liechtenstein | 1 |
+| Montenegro | 1 |
