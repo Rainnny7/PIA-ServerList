@@ -1,6 +1,6 @@
-![Servers](https://img.shields.io/badge/Servers-578-darkgreen)
+![Servers](https://img.shields.io/badge/Servers-608-darkgreen)
 ![Total Regions](https://img.shields.io/badge/Total_Regions-153-darkgreen)
-![Last Updated](https://img.shields.io/badge/Last_Updated-January_1_2027_07:14_EST-darkgreen)
+![Last Updated](https://img.shields.io/badge/Last_Updated-January_1_2027_15:40_EST-darkgreen)
 
 # PIA-ServerList
 An automatically updated list of IPs for PIA servers, this list is updated every hour, and servers in this list will be removed in they have not been seen in the last **Two Weeks**.
@@ -10,28 +10,29 @@ Wanna see the IP list? [Click Here](./servers.json)
 ## Servers
 | Region               | Servers |
 |----------------------|---------|
-| US New York | 14 |
-| CA Toronto | 13 |
-| US Seattle | 11 |
-| US Florida | 10 |
+| US New York | 19 |
+| CA Toronto | 15 |
+| US Seattle | 13 |
+| Netherlands | 13 |
+| US Texas | 13 |
+| US Florida | 11 |
+| US Silicon Valley | 11 |
+| CA Montreal | 11 |
+| US Atlanta | 11 |
+| US East | 10 |
 | Switzerland | 10 |
-| Netherlands | 10 |
-| US Texas | 10 |
-| CA Montreal | 10 |
-| US Atlanta | 10 |
-| US East | 9 |
-| US Chicago | 9 |
-| US Silicon Valley | 9 |
-| CA Vancouver | 8 |
+| UK London | 10 |
+| US Chicago | 10 |
+| CA Vancouver | 9 |
+| CA Ontario | 9 |
 | US Denver | 8 |
-| UK London | 8 |
+| DE Frankfurt | 8 |
 | AU Melbourne | 8 |
-| CA Ontario | 8 |
 | France | 7 |
-| DE Frankfurt | 7 |
 | Venezuela | 6 |
 | Ecuador | 6 |
 | Panama | 6 |
+| US California | 6 |
 | US West | 6 |
 | Singapore | 6 |
 | Bahamas | 6 |
@@ -46,7 +47,6 @@ Wanna see the IP list? [Click Here](./servers.json)
 | US Houston | 6 |
 | Bolivia | 6 |
 | DK Copenhagen | 5 |
-| US California | 5 |
 | Mexico | 5 |
 | ES Madrid | 5 |
 | Belgium | 5 |
@@ -128,6 +128,7 @@ Wanna see the IP list? [Click Here](./servers.json)
 | Macao | 2 |
 | Georgia | 2 |
 | US Iowa | 2 |
+| Liechtenstein | 2 |
 | US North Carolina | 2 |
 | US Oregon | 2 |
 | Serbia | 2 |
@@ -156,10 +157,9 @@ Wanna see the IP list? [Click Here](./servers.json)
 | Egypt | 2 |
 | US Missouri | 2 |
 | Malta | 2 |
+| Montenegro | 2 |
 | US Connecticut | 2 |
 | US Baltimore | 2 |
 | US Alaska | 2 |
 | US Louisiana | 2 |
 | Bangladesh | 2 |
-| Liechtenstein | 1 |
-| Montenegro | 1 |
