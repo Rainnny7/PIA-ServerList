@@ -1,6 +1,6 @@
-![Servers](https://img.shields.io/badge/Servers-608-darkgreen)
+![Servers](https://img.shields.io/badge/Servers-628-darkgreen)
 ![Total Regions](https://img.shields.io/badge/Total_Regions-153-darkgreen)
-![Last Updated](https://img.shields.io/badge/Last_Updated-January_1_2027_15:40_EST-darkgreen)
+![Last Updated](https://img.shields.io/badge/Last_Updated-January_1_2027_20:49_EST-darkgreen)
 
 # PIA-ServerList
 An automatically updated list of IPs for PIA servers, this list is updated every hour, and servers in this list will be removed in they have not been seen in the last **Two Weeks**.
@@ -10,35 +10,35 @@ Wanna see the IP list? [Click Here](./servers.json)
 ## Servers
 | Region               | Servers |
 |----------------------|---------|
-| US New York | 19 |
-| CA Toronto | 15 |
-| US Seattle | 13 |
-| Netherlands | 13 |
-| US Texas | 13 |
-| US Florida | 11 |
-| US Silicon Valley | 11 |
+| US New York | 20 |
+| CA Toronto | 18 |
+| US Seattle | 15 |
+| Netherlands | 15 |
+| US Texas | 14 |
+| US Florida | 12 |
+| US Chicago | 12 |
+| US Silicon Valley | 12 |
+| US Atlanta | 12 |
+| US East | 11 |
+| UK London | 11 |
 | CA Montreal | 11 |
-| US Atlanta | 11 |
-| US East | 10 |
+| CA Vancouver | 10 |
 | Switzerland | 10 |
-| UK London | 10 |
-| US Chicago | 10 |
-| CA Vancouver | 9 |
-| CA Ontario | 9 |
+| CA Ontario | 10 |
 | US Denver | 8 |
 | DE Frankfurt | 8 |
 | AU Melbourne | 8 |
+| Singapore | 7 |
+| JP Tokyo | 7 |
 | France | 7 |
 | Venezuela | 6 |
 | Ecuador | 6 |
 | Panama | 6 |
 | US California | 6 |
 | US West | 6 |
-| Singapore | 6 |
 | Bahamas | 6 |
 | Uruguay | 6 |
 | Costa Rica | 6 |
-| JP Tokyo | 6 |
 | US New Mexico | 6 |
 | Guatemala | 6 |
 | IT Milano | 6 |
